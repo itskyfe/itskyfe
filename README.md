@@ -17,7 +17,7 @@
 
 ### ☀️ About Me
 
-I am an **Information Systems student** at the **Faculty of Engineering, Universitas Mulawarman (UNMUL)** and a **Laboratory Assistant** (PBO, AVD). Focused on building end-to-end software solutions by bridging modern web and mobile development with practical AI integration:
+I am an **Information Systems student** at the **Faculty of Engineering, Universitas Mulawarman** and a **Laboratory Assistant** (PBO, AVD). Focused on building end-to-end software solutions by bridging modern web and mobile development with practical AI integration:
 
 - 🤖 **AI & Backend Systems:** Building REST APIs and Retrieval-Augmented Generation (RAG) pipelines using FastAPI, Gemini API, and FAISS for intelligent, data-grounded applications.
 - 💻 **Full-Stack & Mobile Development:** Developing responsive web and mobile platforms using React, Vue.js, Laravel, Flutter, TailwindCSS, PostgreSQL, MySQL, and Supabase.
@@ -52,5 +52,5 @@ Open to collaborations, software development projects, and AI engineering opport
 
 <p align="center">
   <a href="https://linkedin.com/in/muhammad-rizky-febrianto"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:mrizkyfebrianto26@gmail.com"><img src="https://img.shields.io/badge/EMAIL-MESSAGE%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mrizkyfebrianto26@gmail.com"><img src="https://img.shields.io/badge/EMAIL-MESSAGE%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
