@@ -51,6 +51,6 @@ I am an **Information Systems student** at the **Faculty of Engineering, Univers
 Open to collaborations, software development projects, and AI engineering opportunities.
 
 <p align="center">
-  <a href="https://linkedin.com/in/USERNAME_KAMU"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:EMAIL_KAMU"><img src="https://img.shields.io/badge/EMAIL-MESSAGE%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/muhammad-rizky-febrianto"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mrizkyfebrianto26@gmail.com"><img src="https://img.shields.io/badge/EMAIL-MESSAGE%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
