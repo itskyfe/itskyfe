@@ -1,31 +1,56 @@
-![kyfe](assets/github-header-banner.png)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36D399&center=true&vCenter=true&width=650&lines=Muhammad+Rizky+Febrianto;Aspiring+Full-Stack+AI+Developer;Building+Practical+Digital+Solutions" alt="Typing SVG" />
+</p>
 
-#### 💫 About Me:
-🎓 Studying Information Systems at Universitas Mulawarman.<br>💡 Exploring Data Engineering and Software Development.<br>📚 Continuous learner actively participating in coding camps and technology webinars.
+<h2 align="center">Student · Full-Stack AI Developer</h2>
+
+<p align="center">
+  <a href="https://github.com/itskyfe?tab=followers"><img src="https://img.shields.io/github/followers/itskyfe?label=FOLLOWERS&style=for-the-badge&color=1F2937&logo=github" /></a>
+  <img src="https://komarev.com/ghpvc/?username=itskyfe&label=PROFILE%20VIEWS&color=0E7490&style=for-the-badge" alt="Profile views" />
+</p>
+
+<p align="center">
+  📍 <i>Samarinda, East Kalimantan, Indonesia</i>
+</p>
 
 ---
 
+### ☀️ About Me
 
-#### 💻 Tech Stack:
+I am an **Information Systems student** at the **Faculty of Engineering, Universitas Mulawarman (UNMUL)** and a **Laboratory Assistant** (PBO, AVD). Focused on building end-to-end software solutions by bridging modern web and mobile development with practical AI integration:
 
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
+- 🤖 **AI & Backend Systems:** Building REST APIs and Retrieval-Augmented Generation (RAG) pipelines using FastAPI, Gemini API, and FAISS for intelligent, data-grounded applications.
+- 💻 **Full-Stack & Mobile Development:** Developing responsive web and mobile platforms using React, Vue.js, Laravel, Flutter, TailwindCSS, PostgreSQL, MySQL, and Supabase.
+- 📊 **Data Science & Spatial Analysis:** Applying Python, scikit-learn, and Google Earth Engine for spatial clustering, modeling, and environmental data analysis.
 
 ---
 
-#### 📊 GitHub Stats:
+### 🛠️ Tech Stack
 
-<div align="center">
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" /> |
+| **Frontend & Mobile** | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /> <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" /> |
+| **Backend & Database** | <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /> |
+| **Data & AI** | <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> |
+| **Tools & Deployment** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" /> |
 
-![](https://streak-stats.demolab.com/?user=itskyfe&theme=highcontrast&hide_border=true)
+---
 
-</div>
+### 📊 GitHub Stats
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itskyfe/itskyfe/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itskyfe/itskyfe/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/itskyfe/itskyfe/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=itskyfe&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itskyfe&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+### 📫 Get in Touch
+
+Open to collaborations, software development projects, and AI engineering opportunities.
+
+<p align="center">
+  <a href="https://linkedin.com/in/USERNAME_KAMU"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:EMAIL_KAMU"><img src="https://img.shields.io/badge/EMAIL-MESSAGE%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
